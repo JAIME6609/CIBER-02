@@ -1,0 +1,182 @@
+[
+  {
+    "sample_id": 1032,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9984497219347309,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:interaction_density=0.630",
+      "telemetry:outbound_transfer_score=0.616",
+      "telemetry:event_entropy=0.439",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=5.208"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 630,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9983869402710329,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.390",
+      "telemetry:interaction_density=0.372",
+      "telemetry:cross_zone_ratio=0.299",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=4.406"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 595,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9982826845070968,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.585",
+      "telemetry:interaction_density=0.502",
+      "telemetry:endpoint_anomaly=0.384",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=4.686"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 857,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9981691776452678,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:interaction_density=0.669",
+      "telemetry:outbound_transfer_score=0.611",
+      "telemetry:event_entropy=0.390",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=4.379"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 953,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9981121563075589,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:interaction_density=0.664",
+      "telemetry:event_entropy=0.466",
+      "telemetry:identity_risk=0.340",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=5.053"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 322,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.9980632223700889,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.477",
+      "telemetry:identity_risk=0.264",
+      "telemetry:cross_zone_ratio=0.256",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=5.083"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 1127,
+    "ground_truth": 1,
+    "prediction": 0,
+    "confidence": 0.4720656810327992,
+    "attack_type": "credential_phishing",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:endpoint_anomaly=0.565",
+      "telemetry:outbound_transfer_score=0.545",
+      "telemetry:event_entropy=0.500",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=5.080"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 230,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.4372416958475056,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.871",
+      "telemetry:endpoint_anomaly=0.577",
+      "telemetry:interaction_density=0.530",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=6.712"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 1058,
+    "ground_truth": 1,
+    "prediction": 0,
+    "confidence": 0.42599730921750545,
+    "attack_type": "supply_chain_compromise",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.753",
+      "telemetry:temporal_irregularity=0.705",
+      "telemetry:endpoint_anomaly=0.543",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=8.270"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  },
+  {
+    "sample_id": 299,
+    "ground_truth": 0,
+    "prediction": 0,
+    "confidence": 0.41661510670282353,
+    "attack_type": "benign",
+    "incident_summary": "The current evidence is more consistent with benign operational complexity. The case may be deprioritized, but provenance gaps and subsequent trust-boundary crossings should remain monitored.",
+    "evidence_links": [
+      "telemetry:event_entropy=0.523",
+      "telemetry:outbound_transfer_score=0.467",
+      "telemetry:endpoint_anomaly=0.354",
+      "topology:h1_count=55.000",
+      "topology:h0_count=11.000",
+      "topology:h0_total_persistence=5.823"
+    ],
+    "recommended_action": "Deprioritize with bounded monitoring; do not auto-close when provenance is incomplete.",
+    "policy_requirement": "Explicit analyst approval is required for host isolation, account disabling, or blocking actions."
+  }
+]
